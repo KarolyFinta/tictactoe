@@ -1,0 +1,23 @@
+main {
+    margin: auto;
+    width: 600px;
+    background-color: rgb(223, 221, 221);
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+.jatekter {
+    display: grid;
+    grid-template-columns: 10vw 10vw 10vw;
+    grid-template-rows: 10vw 10vw 10vw;
+    justify-content: center;
+    margin: 10px;
+}
+article {
+text-align: center;
+
+}
+.palyaGomb {
+    width: 10vw;
+    background-color: white;
+}
